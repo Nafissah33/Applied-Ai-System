@@ -12,6 +12,18 @@ You type something like *"I have a senior dog with arthritis, I only have 45 min
 
 It matters because a generic scheduler would give that arthritic dog a 30-minute walk. Grounding the plan in retrieved guidance, refusing medical and dosage questions, and showing sources and confidence is what makes AI advice in a pet-health setting responsible rather than just fluent. It is also a worked example of building an AI feature that is integrated into an existing app and tested, not a standalone demo.
 
+## Run the website (quick start)
+
+The website runs locally and is not hosted online. No API key or account is needed.
+
+```bash
+git clone https://github.com/Nafissah33/Applied-Ai-System.git
+cd Applied-Ai-System
+bash run_app.sh          # creates a virtual environment, installs packages, starts the site
+```
+
+Then open **http://localhost:8501** (press Ctrl+C in the terminal to stop). The site has three tabs: **AI Planner**, **My pets & schedule**, and **Results & responsible AI**. Prefer to see the system without the website? Run `bash walkthrough.sh`.
+
 ## At a glance
 
 | | |
